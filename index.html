@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gerador de Currículo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <form id="form" class="editor no-print">
+      <h2>Seus dados</h2>
+
+      <input type="text" id="full-name" placeholder="Nome completo">
+      <input type="text" id="role" placeholder="Cargo desejado (ex: Desenvolvedor Front-end)">
+      <div class="row">
+        <input type="text" id="email" placeholder="E-mail">
+        <input type="text" id="phone" placeholder="Telefone">
+      </div>
+      <textarea id="summary" rows="3" placeholder="Resumo profissional"></textarea>
+
+      <h3>Experiência</h3>
+      <textarea id="experience" rows="5" placeholder="Uma experiência por linha, ex:&#10;Desenvolvedor Jr — Empresa X (2022-2024)"></textarea>
+
+      <h3>Formação</h3>
+      <textarea id="education" rows="3" placeholder="Uma formação por linha"></textarea>
+
+      <h3>Habilidades</h3>
+      <input type="text" id="skills" placeholder="Separe por vírgula: HTML, CSS, JavaScript...">
+
+      <button type="button" id="print-btn">🖨️ Baixar / Imprimir PDF</button>
+    </form>
+
+    <div id="preview" class="preview">
+      <h1 id="p-name">Seu Nome</h1>
+      <p id="p-role">Cargo desejado</p>
+      <p id="p-contact"></p>
+      <p id="p-summary"></p>
+      <h2>Experiência</h2>
+      <ul id="p-experience"></ul>
+      <h2>Formação</h2>
+      <ul id="p-education"></ul>
+      <h2>Habilidades</h2>
+      <div id="p-skills" class="skills"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
